@@ -130,7 +130,6 @@ Mapping table between doctors and departments.
 4. Run the file `hospital_management.sql` to create the schema and insert sample data.  
 5. Execute queries to test functionalities.  
 
-> **Note:** The SQL file includes foreign key constraints. Make sure to create tables in order, or use `SET FOREIGN_KEY_CHECKS = 0;` temporarily in MySQL to avoid insertion errors.
 
 ---
 
